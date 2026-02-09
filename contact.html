@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SALON - Kapcsolat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">SALON<span>.</span></div>
+    <div class="menu-toggle">&#9776;</div>
+    <div class="nav-links">
+      <a href="index.html">Főoldal</a>
+      <a href="about.html">Rólam</a>
+      <a href="gallery.html">Galéria</a>
+      <a href="prices.html">Árak</a>
+      <a href="booking.html">Időpontfoglalás</a>
+      <a href="contact.html">Kapcsolat</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" style="background-image:url('images/hero1.jpg');">
+    <div class="hero-content">
+      <h1>Kapcsolat</h1>
+      <p>Lépjen velünk kapcsolatba</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="container two-col">
+    <!-- LEFT: CONTACT INFO -->
+    <div>
+      <h2>Elérhetőségeink</h2>
+      <p>📍 Cím: 1051 Budapest, Fő utca 12.</p>
+      <p>📞 Telefon: +36 30 123 4567</p>
+      <p>✉ Email: info@salon.hu</p>
+      <p>⏰ Nyitvatartás:</p>
+      <p>H–P: 09:00–19:00</p>
+      <p>Szo: 09:00–14:00</p>
+
+      <h3>Kövesse közösségi oldalainkat:</h3>
+      <p>
+        <a href="#" style="margin-right:10px;">🐦 Twitter</a>
+        <a href="#" style="margin-right:10px;">📘 Facebook</a>
+        <a href="#">📸 Instagram</a>
+      </p>
+    </div>
+
+    <!-- RIGHT: CONTACT FORM -->
+    <div>
+      <h2>Írjon nekünk</h2>
+      <form id="contactForm">
+        <input type="text" id="contactName" placeholder="Név*" required>
+        <input type="email" id="contactEmail" placeholder="Email" required>
+        <input type="tel" id="contactPhone" placeholder="Telefon*" required>
+        <textarea id="contactMessage" placeholder="Üzenet*" required></textarea>
+        <button type="submit" class="btn">Küldés</button>
+      </form>
+      <div id="contactSuccess" style="display:none; margin-top:20px; color:green;">
+        Üzenete sikeresen elküldve! Köszönjük!
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <h4>Rólunk</h4>
+      <p>Elegáns fodrász és szépségszalon Budapest szívében.</p>
+    </div>
+    <div>
+      <h4>Nyitvatartás</h4>
+      <p>H–P: 09:00–19:00</p>
+      <p>Szo: 09:00–14:00</p>
+    </div>
+    <div>
+      <h4>Kapcsolat</h4>
+      <p>+36 30 123 4567</p>
+      <p>info@salon.hu</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

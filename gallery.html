@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SALON - Galéria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">SALON<span>.</span></div>
+    <div class="menu-toggle">&#9776;</div>
+    <div class="nav-links">
+      <a href="index.html">Főoldal</a>
+      <a href="about.html">Rólam</a>
+      <a href="gallery.html">Galéria</a>
+      <a href="prices.html">Árak</a>
+      <a href="booking.html">Időpontfoglalás</a>
+      <a href="contact.html">Kapcsolat</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" style="background-image:url('images/hero2.jpg');">
+    <div class="hero-content">
+      <h1>Galéria</h1>
+      <p>Tekintse meg munkáinkat</p>
+    </div>
+  </section>
+
+  <!-- FILTER BUTTONS -->
+  <section class="container center filters">
+    <button data-filter="all">Összes</button>
+    <button data-filter="cut">Hajvágás</button>
+    <button data-filter="color">Színezés</button>
+    <button data-filter="style">Styling</button>
+  </section>
+
+  <!-- GALLERY GRID -->
+  <section class="container gallery">
+    <div class="gallery-item" data-category="cut">
+      <img src="images/gallery1.jpg" alt="Hajvágás">
+      <div class="overlay">Hajvágás</div>
+    </div>
+    <div class="gallery-item" data-category="color">
+      <img src="images/gallery2.jpg" alt="Színezés">
+      <div class="overlay">Színezés</div>
+    </div>
+    <div class="gallery-item" data-category="style">
+      <img src="images/gallery3.jpg" alt="Styling">
+      <div class="overlay">Styling</div>
+    </div>
+    <div class="gallery-item" data-category="cut">
+      <img src="images/gallery1.jpg" alt="Hajvágás">
+      <div class="overlay">Hajvágás</div>
+    </div>
+    <div class="gallery-item" data-category="color">
+      <img src="images/gallery2.jpg" alt="Színezés">
+      <div class="overlay">Színezés</div>
+    </div>
+    <div class="gallery-item" data-category="style">
+      <img src="images/gallery3.jpg" alt="Styling">
+      <div class="overlay">Styling</div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox">
+    <span>&times;</span>
+    <img src="" alt="">
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <h4>Rólunk</h4>
+      <p>Elegáns fodrász és szépségszalon Budapest szívében.</p>
+    </div>
+    <div>
+      <h4>Nyitvatartás</h4>
+      <p>H–P: 09:00–19:00</p>
+      <p>Szo: 09:00–14:00</p>
+    </div>
+    <div>
+      <h4>Kapcsolat</h4>
+      <p>+36 30 123 4567</p>
+      <p>info@salon.hu</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

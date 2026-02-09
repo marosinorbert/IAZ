@@ -1,0 +1,402 @@
+/* =========================================================
+   VARIABLES
+========================================================= */
+:root {
+  --gold: #D4AF37;
+  --black: #1a1a1a;
+  --white: #ffffff;
+  --gray-light: #f5f5f5;
+  --gray: #666666;
+  --transition: 0.3s ease;
+}
+
+/* =========================================================
+   RESET
+========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--black);
+  background-color: var(--white);
+  line-height: 1.6;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: Georgia, serif;
+  color: var(--black);
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+/* =========================================================
+   LAYOUT
+========================================================= */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 0;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+  align-items: center;
+}
+
+.center {
+  text-align: center;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+}
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+nav {
+  position: fixed;
+  top:0; left:0; right:0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: transparent;
+  z-index: 999;
+  transition: var(--transition);
+}
+
+nav.scrolled {
+  background: var(--white);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav .logo span {
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links.show {
+  display: flex;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  text-align: center;
+}
+
+.hero::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background: rgba(0,0,0,0.4);
+  z-index:0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.hero p {
+  font-size: 24px;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+}
+
+.btn {
+  background: var(--gold);
+  color: var(--white);
+  padding: 15px 35px;
+  border-radius: 50px;
+  font-size: 16px;
+  transition: var(--transition);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* =========================================================
+   SECTIONS / CARDS
+========================================================= */
+.services .card {
+  background: var(--white);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: var(--transition);
+  text-align: center;
+}
+
+.services .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* =========================================================
+   PARALLAX
+========================================================= */
+.parallax {
+  height: 400px;
+  background-image: url('images/hero2.jpg');
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+/* =========================================================
+   CTA
+========================================================= */
+.cta {
+  background: var(--black);
+  color: var(--white);
+  padding: 100px 0;
+  text-align: center;
+}
+
+.cta .btn {
+  background: var(--gold);
+  color: var(--black);
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+footer {
+  background: var(--black);
+  color: var(--white);
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+  padding: 60px 50px;
+}
+
+footer h4 {
+  margin-bottom: 15px;
+}
+
+footer p {
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* =========================================================
+   PRICES
+========================================================= */
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dotted var(--gray);
+  padding: 15px 0;
+}
+
+/* =========================================================
+   FORMS
+========================================================= */
+input, select, textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid var(--gray);
+  border-radius: 10px;
+  transition: var(--transition);
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 10px rgba(212,175,55,0.4);
+  outline: none;
+}
+
+/* =========================================================
+   MULTI-STEP FORM + PROGRESS BAR
+========================================================= */
+.progress-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.progress-step {
+  position: relative;
+  flex: 1;
+  text-align: center;
+}
+
+.progress-step::before {
+  content:"";
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform: translate(-50%, -50%);
+  width:25px; height:25px;
+  border-radius:50%;
+  background: var(--gray-light);
+  z-index:1;
+  transition: var(--transition);
+}
+
+.progress-step.active::before {
+  background: var(--gold);
+  box-shadow: 0 0 10px var(--gold);
+}
+
+.progress-step::after {
+  content:"";
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:100%;
+  height:4px;
+  background: var(--gray-light);
+  transform: translateX(12px);
+  z-index:0;
+}
+
+/* =========================================================
+   GALLERY
+========================================================= */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-item .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset:0;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.8);
+  z-index: 1000;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 80%;
+  border-radius: 15px;
+  animation: scaleUp 0.5s ease forwards;
+}
+
+.lightbox span {
+  position: absolute;
+  top:20px; right:30px;
+  font-size: 40px;
+  color: var(--white);
+  cursor: pointer;
+}
+
+@keyframes scaleUp {
+  0% { transform: scale(0.7); opacity:0; }
+  100% { transform: scale(1); opacity:1; }
+}
+
+/* =========================================================
+   COUNTERS
+========================================================= */
+.counter {
+  font-size: 50px;
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media(max-width:1024px){
+  .two-col { grid-template-columns:1fr; gap:50px; }
+  .grid-3 { grid-template-columns:1fr; }
+  nav { padding: 15px 30px; }
+  .hero h1 { font-size:48px; }
+  .hero p { font-size:20px; }
+}
+
+@media(max-width:600px){
+  .menu-toggle { display:block; }
+  .nav-links { display:none; flex-direction: column; gap:15px; background: var(--white); position:absolute; top:70px; right:50px; padding:20px; border-radius:10px; }
+}

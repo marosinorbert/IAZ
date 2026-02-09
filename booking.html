@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SALON - Időpontfoglalás</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">SALON<span>.</span></div>
+    <div class="menu-toggle">&#9776;</div>
+    <div class="nav-links">
+      <a href="index.html">Főoldal</a>
+      <a href="about.html">Rólam</a>
+      <a href="gallery.html">Galéria</a>
+      <a href="prices.html">Árak</a>
+      <a href="booking.html">Időpontfoglalás</a>
+      <a href="contact.html">Kapcsolat</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" style="background-image:url('images/hero2.jpg');">
+    <div class="hero-content">
+      <h1>Időpontfoglalás</h1>
+      <p>Foglaljon könnyedén, pár lépésben</p>
+    </div>
+  </section>
+
+  <!-- BOOKING FORM -->
+  <section class="container">
+    <div class="progress-bar">
+      <div class="progress-step active">Szolgáltatás</div>
+      <div class="progress-step">Időpont</div>
+      <div class="progress-step">Adatok</div>
+    </div>
+
+    <form id="bookingForm">
+
+      <!-- STEP 1: SERVICE -->
+      <div class="step active">
+        <h2>Válassza ki a szolgáltatást</h2>
+        <div class="grid-3">
+          <label class="card">
+            <input type="radio" name="service" value="Női hajvágás" required>
+            Női hajvágás
+          </label>
+          <label class="card">
+            <input type="radio" name="service" value="Férfi hajvágás">
+            Férfi hajvágás
+          </label>
+          <label class="card">
+            <input type="radio" name="service" value="Gyermek hajvágás">
+            Gyermek hajvágás
+          </label>
+        </div>
+        <button type="button" class="next-step btn">Tovább</button>
+      </div>
+
+      <!-- STEP 2: DATE & TIME -->
+      <div class="step">
+        <h2>Válassza ki a dátumot és időt</h2>
+        <input type="date" id="date" required>
+        <select id="time" required>
+          <option value="">Válasszon időpontot</option>
+          <option>09:00</option>
+          <option>09:30</option>
+          <option>10:00</option>
+          <option>10:30</option>
+          <option>11:00</option>
+          <option>11:30</option>
+          <option>12:00</option>
+          <option>12:30</option>
+          <option>13:00</option>
+          <option>13:30</option>
+          <option>14:00</option>
+          <option>14:30</option>
+          <option>15:00</option>
+          <option>15:30</option>
+          <option>16:00</option>
+          <option>16:30</option>
+          <option>17:00</option>
+          <option>17:30</option>
+          <option>18:00</option>
+        </select>
+        <div style="display:flex; gap:20px;">
+          <button type="button" class="prev-step btn">Vissza</button>
+          <button type="button" class="next-step btn">Tovább</button>
+        </div>
+      </div>
+
+      <!-- STEP 3: PERSONAL DETAILS -->
+      <div class="step">
+        <h2>Adja meg adatait</h2>
+        <input type="text" id="name" placeholder="Név*" required>
+        <input type="email" id="email" placeholder="Email">
+        <input type="tel" id="phone" placeholder="Telefon*" required>
+        <textarea id="note" placeholder="Megjegyzés"></textarea>
+
+        <div class="summary" style="margin-bottom:20px;">
+          <h3>Összegzés:</h3>
+          <p>Szolgáltatás: <span id="summaryService"></span></p>
+          <p>Dátum: <span id="summaryDate"></span></p>
+          <p>Idő: <span id="summaryTime"></span></p>
+        </div>
+
+        <div style="display:flex; gap:20px;">
+          <button type="button" class="prev-step btn">Vissza</button>
+          <button type="button" id="submitBooking" class="btn">Foglalás</button>
+        </div>
+      </div>
+
+    </form>
+
+    <!-- SUCCESS MODAL -->
+    <div class="booking-success" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:1000; color:white;">
+      <div style="background:white; color:black; padding:40px; border-radius:15px; text-align:center;">
+        <h2>Foglalás sikeres!</h2>
+        <p>Köszönjük, hamarosan felvesszük Önnel a kapcsolatot.</p>
+        <button id="closeSuccess" class="btn">Bezárás</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <h4>Rólunk</h4>
+      <p>Elegáns fodrász és szépségszalon Budapest szívében.</p>
+    </div>
+    <div>
+      <h4>Nyitvatartás</h4>
+      <p>H–P: 09:00–19:00</p>
+      <p>Szo: 09:00–14:00</p>
+    </div>
+    <div>
+      <h4>Kapcsolat</h4>
+      <p>+36 30 123 4567</p>
+      <p>info@salon.hu</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
